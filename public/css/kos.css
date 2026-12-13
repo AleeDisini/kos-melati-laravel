@@ -1,0 +1,61 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; font-family: Arial, sans-serif; color: #333; background: #f2f2f2; }
+body { margin: 30px; line-height: 1.5; }
+.kepala-situs, .navigasi, main, .kaki-situs { max-width: 1200px; margin-inline: auto; }
+.kepala-situs { padding: 24px; text-align: center; background: #dce6f1; }
+.kepala-situs h1 { color: darkblue; margin: 0 0 18px; }
+.kepala-situs p { margin: 0; }
+.navigasi { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px 22px; padding: 13px; background: #ddd; margin-bottom: 20px; }
+a { color: darkblue; text-underline-offset: 3px; }
+.navigasi a, .tautan-nav { text-decoration: none; }
+.navigasi a:hover, a:hover, .tautan-nav:hover { color: #b34414; text-decoration: underline; }
+.form-keluar { display: inline; margin: 0; }
+.tautan-nav { padding: 0; border: 0; background: transparent; color: darkblue; font: inherit; cursor: pointer; }
+main { padding: 22px; background: white; border: 1px solid #ccc; overflow-x: auto; margin-bottom: 24px; }
+h2 { color: #304d6d; }
+.tabel-bungkus { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #999; padding: 10px; text-align: left; vertical-align: top; }
+th { background: #dce6f1; }
+.kosong { text-align: center; color: #666; }
+.detail-kamar { margin-bottom: 25px; }
+.judul-aksi { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+.judul-aksi h2, .judul-aksi p { margin-top: 0; }
+.tombol, button { display: inline-block; padding: 11px 18px; border: 0; border-radius: 5px; background: #243f96; color: white; font: inherit; text-decoration: none; cursor: pointer; }
+.tombol:hover, button:hover { color: white; background: #182b69; }
+.aksi { white-space: nowrap; }
+.aksi a { margin-right: 12px; }
+.tautan-bahaya { color: #a62924; }
+.panel-form { max-width: 740px; margin: 24px auto; }
+.panel-form label { display: block; font-weight: bold; margin: 17px 0 6px; }
+input:not([type=checkbox]), select, textarea { display: block; width: 100%; padding: 11px; border: 1px solid #8e9caf; border-radius: 4px; font: inherit; }
+input[type=checkbox] { margin-right: 7px; }
+.panel-form textarea { resize: vertical; }
+.panel-form small { display: block; margin-top: 5px; color: #536276; }
+.panel-form button { margin-top: 22px; }
+.panel-form .label-ingat { display: flex; align-items: center; font-weight: normal; }
+.baris-tombol { display: flex; align-items: center; gap: 20px; margin-top: 20px; }
+.baris-tombol button { margin: 0; }
+button.tombol-bahaya { background: #a62924; }
+button.tombol-bahaya:hover { background: #7d211c; }
+.pesan { max-width: 1200px; margin: 14px auto; padding: 13px 16px; border-radius: 4px; }
+.status { color: #145b32; background: #e5f5eb; border-left: 4px solid #23834b; }
+.gagal { color: #94291f; background: #fff0ef; border-left: 4px solid #b83025; }
+.gagal ul { margin-bottom: 0; }
+.pengantar { color: #666; }
+.tautan-tengah { text-align: center; margin-top: 20px; }
+.kaki-situs { border-top: 1px solid gray; padding-top: 15px; font-size: 14px; }
+.kaki-situs h2 { margin-bottom: 12px; }
+.kaki-situs p { margin: 4px 0; }
+:focus-visible { outline: 3px solid #e69d12; outline-offset: 3px; }
+@media(max-width: 640px) { body { margin: 12px; } .kepala-situs { padding: 20px 12px; } main { padding: 15px; } th, td { padding: 8px; } .navigasi { gap: 8px 12px; } }.field-password { position: relative; }
+.field-password input { padding-right: 48px; }
+.panel-form .tombol-lihat-sandi { position: absolute; top: 50%; right: 5px; transform: translateY(-50%); display: grid; place-items: center; width: 40px; height: 40px; margin: 0; padding: 8px; border: 0; background: transparent; color: #304d6d; }
+.panel-form .tombol-lihat-sandi:hover { background: #edf2f8; color: #182b69; }
+.tombol-lihat-sandi svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tombol-lihat-sandi .garis-mata { display: none; }
+.tombol-lihat-sandi[aria-pressed="false"] .garis-mata { display: block; }
+.form-keluar .tautan-nav { padding: 7px 13px; border-radius: 5px; background: #b34414; color: #fff; text-decoration: none; }
+.form-keluar .tautan-nav:hover { background: #8f3510; color: #fff; text-decoration: none; }
+.aksi form { display: inline; margin: 0; }
+.aksi .tombol-aksi { margin: 0 0 0 4px; padding: 5px 9px; font-size: 0.9em; }

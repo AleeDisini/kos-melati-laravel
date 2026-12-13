@@ -1,0 +1,73 @@
+{
+  "GET semua": {
+    "status": 200,
+    "body": {
+      "data": [
+        {
+          "id": 1,
+          "tipe": "Standar",
+          "ukuran": "3 x 3 meter",
+          "harga": 795000,
+          "fasilitas": "Kasur, lemari, kipas angin,Tv kotak kecil",
+          "deskripsi": "Kamar sederhana dengan fasilitas dasar dan kamar mandi luar."
+        },
+        {
+          "id": 2,
+          "tipe": "AC",
+          "ukuran": "3 x 4 meter",
+          "harga": 1200000,
+          "fasilitas": "Kasur, lemari, AC, TV, kamar mandi dalam, WiFi, kulkas",
+          "deskripsi": "Kamar lebih luas dengan AC dan kamar mandi dalam."
+        }
+      ]
+    }
+  },
+  "GET ID": {
+    "status": 200,
+    "body": {
+      "data": {
+        "id": 1,
+        "tipe": "Standar",
+        "ukuran": "3 x 3 meter",
+        "harga": 795000,
+        "fasilitas": "Kasur, lemari, kipas angin,Tv kotak kecil",
+        "deskripsi": "Kamar sederhana dengan fasilitas dasar dan kamar mandi luar."
+      }
+    }
+  },
+  "POST": {
+    "status": 201,
+    "body": {
+      "data": {
+        "id": 3,
+        "tipe": "Uji API Postman",
+        "ukuran": "2 x 3 meter",
+        "harga": 500000,
+        "fasilitas": "Kasur, meja",
+        "deskripsi": "Data uji REST API sementara."
+      }
+    }
+  },
+  "PUT": {
+    "status": 200,
+    "body": {
+      "data": {
+        "id": 3,
+        "tipe": "Uji API Postman Diubah",
+        "ukuran": "2 x 3 meter",
+        "harga": 525000,
+        "fasilitas": "Kasur, meja, lemari",
+        "deskripsi": "Data uji API yang sudah diubah."
+      }
+    }
+  },
+  "DELETE": {
+    "status": 204,
+    "body": []
+  },
+  "CHECK akhir": {
+    "status": 200,
+    "testRecordExists": false,
+    "deletedTestId": 3
+  }
+}
