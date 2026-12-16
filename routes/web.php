@@ -45,3 +45,8 @@ Route::middleware('auth')->group(function () {
         Route::put('/admin/kamar/{id}', [TipeKamarController::class, 'update'])->name('admin.kamar.update');
     });
 });
+
+// API endpoint for deployment practicum
+Route::get('/api/tipe-kamar', function () {
+    return \Illuminate\Support\Facades\DB::table('tipe_kamar')->get();
+});
